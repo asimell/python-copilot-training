@@ -172,3 +172,9 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Robot Framework stuff:
+output.xml
+log.html
+report.html
+playwright-log.txt
